@@ -6,17 +6,13 @@ Everything controlled by label and INI files in my GitHub repo (`Thinesh-Subrama
 
 ---
 ## Comments
-Keep this idea but I'm thinking even better way to organize my tools as single component
+Keeping this idea but I'm thinking even better way to organize my tools as single component
 I've just started and I'm still thinking of better way to design this as this will help reduce 90% of time performing cliche manual debugging lol
 
 ---
 
-## Why I built this
-
-* Tired of manually copying scripts to every new box
+## Purpose
 * multple tools scatered in repo so this helps to manage all the repos
-* Need ephemeral debug containers *and* persistent offline images
-* Add new tools by add label: 'toolbox' to repo and INI files 
 * Work even if network is down (tarball / docker image / USB install)
 
 ---
